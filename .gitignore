@@ -1,0 +1,25 @@
+# Node
+node_modules/
+npm-debug.log
+package-lock.json.bak
+
+# Angular
+/frontend/dist/
+/frontend/.angular/cache/
+/frontend/tmp/
+
+# Entornos
+.env
+.env.local
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Docker
+*.env.docker
